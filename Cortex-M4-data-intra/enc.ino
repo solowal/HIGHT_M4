@@ -366,9 +366,9 @@ STRFY( TEXT_SHIFT(X0, X1, X2, X3, T0) )
 " EOR R12, R8, R4, LSL #8   \n\t"
 " EOR R14, R9, R5, LSL #8   \n\t"
 
-" ADD R10, R10, R11     \n\t"
-" ADD R12, R12, R14     \n\t"
-" ADD R10, R10, R12     \n\t"
+" ORR R10, R10, R11     \n\t"
+" ORR R12, R12, R14     \n\t"
+" ORR R10, R10, R12     \n\t"
 
 
 //
